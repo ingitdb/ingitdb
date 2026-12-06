@@ -2,7 +2,7 @@
 
 This directory holds the normative specification for the **inGitDB database format and engine** — the contract that every implementation (CLI, server, language clients) must honor.
 
-The spec is written in [SpecScore](https://specscore.md/) format: features are atomic, each declares its requirements (REQs) and acceptance criteria (ACs), and references between features are explicit.
+The spec is written in [SpecsCore](https://specscore.md/) format: features are atomic, each declares its requirements (REQs) and acceptance criteria (ACs), and references between features are explicit.
 
 ## Structure
 
@@ -10,7 +10,7 @@ The spec is written in [SpecScore](https://specscore.md/) format: features are a
 | ------------------------------------------------------------------------ | ------------------------------------------------------------------ |
 | [`features/`](./features/README.md)                                      | Top-level features that define the format, schema, and engine.     |
 
-Each feature lives in its own directory under `features/<feature-name>/README.md` and follows the [SpecScore feature specification](https://specscore.md/feature-specification). The features index at [`features/README.md`](./features/README.md) lists every feature with its current status and a one-sentence summary.
+Each feature lives in its own directory under `features/<feature-name>/README.md` and follows the [SpecsCore feature specification](https://specscore.md/feature-specification). The features index at [`features/README.md`](./features/README.md) lists every feature with its current status and a one-sentence summary.
 
 ## Scope
 
@@ -24,7 +24,7 @@ It does **not** describe:
 
 ## Validation
 
-The spec tree is linted against SpecScore structural conventions using:
+The spec tree is linted against SpecsCore structural conventions using:
 
 ```bash
 specscore spec lint --severity info

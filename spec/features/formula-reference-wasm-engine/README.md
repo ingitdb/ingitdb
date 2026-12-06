@@ -5,7 +5,7 @@ status: Draft
 
 # Feature: Formula Reference WASM Engine
 
-> [SpecScore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/ingitdb/ingitdb/spec/features/formula-reference-wasm-engine?op=explore) | [Edit](https://specscore.studio/app/github.com/ingitdb/ingitdb/spec/features/formula-reference-wasm-engine?op=edit) | [Ask question](https://specscore.studio/app/github.com/ingitdb/ingitdb/spec/features/formula-reference-wasm-engine?op=ask) | [Request change](https://specscore.studio/app/github.com/ingitdb/ingitdb/spec/features/formula-reference-wasm-engine?op=request-change) |
+> [SpecsCore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/ingitdb/ingitdb/spec/features/formula-reference-wasm-engine?op=explore) | [Edit](https://specscore.studio/app/github.com/ingitdb/ingitdb/spec/features/formula-reference-wasm-engine?op=edit) | [Ask question](https://specscore.studio/app/github.com/ingitdb/ingitdb/spec/features/formula-reference-wasm-engine?op=ask) | [Request change](https://specscore.studio/app/github.com/ingitdb/ingitdb/spec/features/formula-reference-wasm-engine?op=request-change) |
 **Status:** Draft
 **Date:** 2026-06-02
 **Owner:** alexander.trakhimenok@gmail.com

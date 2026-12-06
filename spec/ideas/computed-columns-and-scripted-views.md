@@ -76,7 +76,7 @@ A normative computed-column specification for inline expressions over stored sca
 | Might-be-true | The same engine extends cleanly to Phase-2 scripted materialized views (imperative, multi-record), not just per-record expressions | Sketch a scripted-view example in the candidate language; confirm it stays deterministic and sandboxable |
 
 
-## SpecScore Integration
+## SpecsCore Integration
 
 - **New Features this would create:** a normative `computed-columns` Feature (inline-formula expressions, MVP); a `formula-conformance` Feature (or section) defining the cross-language conformance vectors; later, a scripted-views capability
 - **Existing Features affected:** `materialized-views` (extended in Phase 2 to allow script-generated views); `collection-schema` (a column gains an optional formula attribute); `referential-integrity` (a computed column may be a foreign key, validated against the derived value)

@@ -5,7 +5,7 @@ status: Draft
 
 # Feature: Collection Schema
 
-> [SpecScore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/ingitdb/ingitdb/spec/features/collection-schema?op=explore) | [Edit](https://specscore.studio/app/github.com/ingitdb/ingitdb/spec/features/collection-schema?op=edit) | [Ask question](https://specscore.studio/app/github.com/ingitdb/ingitdb/spec/features/collection-schema?op=ask) | [Request change](https://specscore.studio/app/github.com/ingitdb/ingitdb/spec/features/collection-schema?op=request-change) |
+> [SpecsCore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/ingitdb/ingitdb/spec/features/collection-schema?op=explore) | [Edit](https://specscore.studio/app/github.com/ingitdb/ingitdb/spec/features/collection-schema?op=edit) | [Ask question](https://specscore.studio/app/github.com/ingitdb/ingitdb/spec/features/collection-schema?op=ask) | [Request change](https://specscore.studio/app/github.com/ingitdb/ingitdb/spec/features/collection-schema?op=request-change) |
 **Status:** Draft
 **Source Ideas:** —
 

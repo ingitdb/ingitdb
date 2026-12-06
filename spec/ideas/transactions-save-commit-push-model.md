@@ -120,7 +120,7 @@ degrades to dirty trees swept up by the next committer.
 | Should-be-true | Async publication with single-flight coalescing loses no acknowledged data on process crash (commits are local; only the push is pending) | Kill-the-process tests around the pusher; verify `git log` vs remote after restart |
 | Might-be-true | Non-fast-forward push rejections can be handled with fetch+rebase for append-mostly record workloads without corrupting definitions | Simulate concurrent clones pushing to one remote; measure rebase success/conflict rates on record-file layouts |
 
-## SpecScore Integration
+## SpecsCore Integration
 
 - Promote to a Feature under `spec/features/` (e.g. `transactions/`) defining
   REQ ids for: ladder levels and their guarantees, rollback behavior,
