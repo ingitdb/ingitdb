@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Draft
 ---
 
@@ -98,4 +98,4 @@ A namespace import like `todo.*: demo-dbs/todo` expands to `todo.<id>` for every
 - What happens when two namespace imports yield the same fully-qualified collection ID — error, or last-write-wins?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

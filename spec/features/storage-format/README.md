@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Draft
 ---
 
@@ -90,4 +90,4 @@ Reading any record file and writing it back without modifying any field value pr
 - What is the policy for embedded large blobs — link out to a separate file or accept inline base64?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

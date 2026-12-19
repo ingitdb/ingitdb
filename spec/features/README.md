@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/features-index-specification
+format: https://specscore.org/features-index-specification
 ---
 
 # inGitDB Feature Index
@@ -10,20 +10,20 @@ This index lists every top-level feature that defines the inGitDB database forma
 
 | Feature | Status | Description |
 |---|---|---|
-| [storage-format](storage-format/README.md) | Draft | Records are plain YAML or JSON files on disk — human-readable and Git-diffable, with no proprietary binary encoding. |
-| [collection](collection/README.md) | Draft | A collection is a directory of records validated against a single schema; collections may contain sub-collections. |
-| [collection-schema](collection-schema/README.md) | Draft | `.collection/definition.yaml` declares columns, column types, and the record file layout for a collection. |
-| [record-file-types](record-file-types/README.md) | Draft | Three supported record file types (`map[string]any`, `[]map[string]any`, `map[string]map[string]any`) determine how records are stored on disk. |
-| [git-as-storage-engine](git-as-storage-engine/README.md) | Draft | Git is the storage engine — every change is a commit and branching, merging, bisect and revert work natively on data. |
-| [repository-configuration](repository-configuration/README.md) | Draft | The `.ingitdb/` directory at the repository root holds optional configuration files; an absent or empty directory is a valid empty database. |
-| [root-collections](root-collections/README.md) | Draft | `root-collections.yaml` is a flat map from collection ID to directory path, with namespace imports via the `prefix.*` syntax. |
-| [default-namespace](default-namespace/README.md) | Draft | The optional `default_namespace` setting prefixes a database's own collection IDs when it is opened directly. |
-| [localization](localization/README.md) | Draft | Multi-language support via the `languages` setting, declaring required and optional language codes. |
-| [materialized-views](materialized-views/README.md) | Draft | Pre-computed view files generated under `$ingitdb/`, treated as derived artifacts and rebuilt during validation. |
-| [referential-integrity](referential-integrity/README.md) | Draft | Foreign-key style references between collections; broken references are surfaced as validation errors. |
-| [markdown-records](markdown-records/README.md) | Draft | TODO: Add description. |
-| [computed-columns](computed-columns/README.md) | Approved | TODO: Add description. |
-| [formula-reference-wasm-engine](formula-reference-wasm-engine/README.md) | Draft | Deferred reference Starlark→WASM engine that makes byte-identical cross-implementation formula evaluation structural; conformance stays defined by the computed-columns vectors. |
+| [Storage Format](storage-format/README.md) | Draft | inGitDB stores every record as a plain text file on disk encoded as YAML, JSON, TOML, Markdown-with-frontmatter, or INGR (in-Git Records). The format is human-readable, Git-diffable, and contains no proprietary binary structures, indexes, or daemon-managed state. A clone of the repository is a complete copy of the database. |
+| [Collection](collection/README.md) | Draft | A collection is a directory of records validated against a single schema. Collections are addressed by an ID composed of alphanumerics and dots, and they may nest: a record in one collection can itself contain sub-collections, allowing naturally hierarchical data without joins or foreign keys. |
+| [Collection Schema](collection-schema/README.md) | Draft | Every collection has a declarative schema in `.collection/definition.yaml` that defines its columns, their types, the record file storage layout, and optional metadata such as localized titles and view configuration. The schema is the authoritative description of what records the collection may hold. |
+| [Record File Types](record-file-types/README.md) | Draft | A collection's `record_file.type` selects one of three on-disk layouts for its records: one file per record (`map[string]any`), a single list file containing all records (`[]map[string]any`), or a single dictionary file keyed by record ID (`map[string]map[string]any`). Each type implies a distinct directory layout and Git diff behavior. |
+| [Git as Storage Engine](git-as-storage-engine/README.md) | Draft | In inGitDB, Git is not a backup or transport layer — it is the storage engine. Every write produces a commit, every isolated change set is a branch, and the full history of the database is preserved. Standard Git operations — branch, merge, bisect, revert, blame, cherry-pick — apply directly to data records. |
+| [Repository Configuration](repository-configuration/README.md) | Draft | A `.ingitdb/` directory at the repository root holds an inGitDB database's configuration: which collections exist, where they live, what languages are supported, and what default namespace applies. Every file inside `.ingitdb/` is optional — an absent or empty `.ingitdb/` directory is a valid empty inGitDB database. |
+| [Root Collections](root-collections/README.md) | Draft | `.ingitdb/root-collections.yaml` is a flat YAML map declaring every root collection in a database. Each entry maps a collection ID to a directory path. Namespace imports — keys ending in `.*` — pull in all root collections from another database, prefixed with the import alias. |
+| [Default Namespace](default-namespace/README.md) | Draft | The optional `default_namespace` field in `.ingitdb/settings.yaml` declares a namespace prefix that is automatically applied to a database's own collection IDs when the database is opened directly. When the same database is imported by another database via a namespace import, the import alias overrides `default_namespace`. |
+| [Localization](localization/README.md) | Draft | inGitDB supports multi-language record fields through the `languages` setting in `.ingitdb/settings.yaml`. Each entry declares a language code as either `required` or `optional`. Required languages must appear before optional ones, and the declared order is the display order used by tooling. |
+| [Materialized Views](materialized-views/README.md) | Draft | Materialized views are pre-computed output files generated under the `$ingitdb/` directory at the repository root, mirroring the collection tree. They include collection-level views, record-level views, and root-level views, and are treated as derived artifacts: rebuilt during validation, never edited by hand, and safe to delete because they can be regenerated. |
+| [Referential Integrity](referential-integrity/README.md) | Draft | A column may declare a `foreign_key` referencing another collection. Validation reports broken references — values that do not match any record ID in the referenced collection — as errors. The same metadata enables the materializer to generate FK-filtered views without a runtime query engine. |
+| [Markdown Records](markdown-records/README.md) | Draft | A collection MAY declare its record file format as `markdown`, in which case records are stored as `.md` files with YAML frontmatter delimited by `---`. Frontmatter keys map flat to columns declared in the collection schema; the document body — every byte between the closing `---` and end-of-file — maps to a single configurable content column, named `$content` by default. The body is preserved byte-for-byte by both reader and writer. |
+| [Computed Columns](computed-columns/README.md) | Approved | A collection column may declare an inline **formula** whose value is derived from the record's other stored fields rather than stored on disk. This Feature defines computed columns normatively — the formula language, evaluation semantics, typing, and error behavior — so that every inGitDB implementation (the Go CLI, a TypeScript client, and future ones) produces **byte-identical** results from the same schema and data. |
+| [Formula Reference WASM Engine](formula-reference-wasm-engine/README.md) | Draft | A reference Starlark engine compiled to WebAssembly that any inGitDB implementation MAY embed to evaluate computed-column formulas, making byte-identical cross-implementation results structural rather than tested-after-the-fact. This Feature builds on the [`computed-columns`](../computed-columns/README.md) Feature, which defines the formula language, deterministic sandbox, and the conformance vectors that remain the single normative authority. |
 
 ## Feature Summaries
 
@@ -77,4 +77,4 @@ Columns may declare a `foreign_key` referencing another collection. Validation r
 - Should referential-integrity validation be configurable (warn vs. error) per column, or is it always strict?
 
 ---
-*This document follows the https://specscore.md/features-index-specification*
+*This document follows the https://specscore.org/features-index-specification*

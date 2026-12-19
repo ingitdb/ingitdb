@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Draft
 ---
 
@@ -101,4 +101,4 @@ Running validation twice in a row over unchanged source data produces no Git dif
 - Should views be excluded from `git diff` summaries by default to reduce review noise on large data changes?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

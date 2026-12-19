@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Draft
 ---
 
@@ -82,4 +82,4 @@ A configuration with required languages first followed by optional languages is 
 - Should validation flag a record that is missing a translation in a required language as an error or as a warning?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

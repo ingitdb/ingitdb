@@ -77,4 +77,4 @@ establishing that a conforming implementation passes every published vector. (Pr
 - Should computed columns be allowed to declare a `foreign_key` validated against the derived value (extending `referential-integrity`)? Deferred from this MVP; tracked as an Outstanding Question on the source Feature, names no AC, and is out of this Plan.
 
 ---
-*This document follows the https://specscore.md/plan-specification*
+*This document follows the https://specscore.org/plan-specification*

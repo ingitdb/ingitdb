@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Draft
 ---
 
@@ -79,4 +79,4 @@ A user creates a branch, modifies records on it, and merges it back to the main 
 - Are non-Git VCS backends (e.g. Mercurial, Jujutsu) explicitly out of scope, or are they a future consideration?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*
