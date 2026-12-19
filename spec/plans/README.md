@@ -1,12 +1,12 @@
 ---
-format: https://specscore.md/plans-index-specification
+format: https://specscore.org/plans-index-specification
 ---
 
 # Plans
 
 Implementation plans that decompose approved SpecsCore Features into ordered,
 AC-mapped task lists. Each plan lives at `spec/plans/<slug>.md` and follows the
-[SpecsCore plan specification](https://specscore.md/plan-specification).
+[SpecsCore plan specification](https://specscore.org/plan-specification).
 
 ## Contents
 
@@ -19,4 +19,4 @@ AC-mapped task lists. Each plan lives at `spec/plans/<slug>.md` and follows the
 None at this time.
 
 ---
-*This document follows the https://specscore.md/plans-index-specification*
+*This document follows the https://specscore.org/plans-index-specification*

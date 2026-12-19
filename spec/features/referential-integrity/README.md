@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Draft
 ---
 
@@ -76,4 +76,4 @@ Not defined yet.
 - How are foreign keys into namespace-imported collections expressed — by the local alias or by the imported database's own collection ID?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

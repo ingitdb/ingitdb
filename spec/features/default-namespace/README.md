@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Draft
 ---
 
@@ -87,4 +87,4 @@ The same database, when imported by another database as `productivity.*`, expose
 - Can `default_namespace` itself contain a dot to declare a multi-segment namespace (e.g. `org.todo`), or is it constrained to a single segment?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

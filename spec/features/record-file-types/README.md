@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Draft
 ---
 
@@ -130,4 +130,4 @@ A `map[string]any` collection that places a `README.md` in its records directory
 - Should `map[string]map[string]any` allow ordering metadata, or is the dictionary type explicitly unordered?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

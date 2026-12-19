@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/idea-specification
+format: https://specscore.org/idea-specification
 status: Draft
 ---
 
@@ -147,3 +147,6 @@ degrades to dirty trees swept up by the next committer.
    (e.g. flock strategy is clearly implementation; is rollback mechanics)?
 6. Should isolation be strengthened to read-committed (`HEAD` blob reads)
    for readonly transactions, and at what plumbing cost?
+
+---
+*This document follows the https://specscore.org/idea-specification*

@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Draft
 ---
 
@@ -80,4 +80,4 @@ Feature, run inside each implementation's own CI once a second implementation ex
 - How does the Go reference implementation migrate from its native `starlark-go` embedding to the shared WASM engine, and on what timeline?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

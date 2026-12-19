@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/idea-specification
+format: https://specscore.org/idea-specification
 status: Specifying
 ---
 
@@ -91,4 +91,4 @@ A normative computed-column specification for inline expressions over stored sca
 - For Phase-2 scripted views: how does a Starlark view script receive a collection's records and emit view rows (the contract surface), while staying deterministic and sandboxed?
 
 ---
-*This document follows the https://specscore.md/idea-specification*
+*This document follows the https://specscore.org/idea-specification*

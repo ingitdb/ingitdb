@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Draft
 ---
 
@@ -102,4 +102,4 @@ Attempting to write a record missing a required column's value fails with an err
 - How are schema versions handled when the published JSON Schema evolves — does the file declare its target schema version?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

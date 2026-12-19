@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Draft
 ---
 
@@ -87,4 +87,4 @@ A directory with a `.collection/definition.yaml` and records that conform to tha
 - How are sub-collections discovered when the parent uses `record_file.type: map[string]any` (one file per record) versus the list/dictionary types where there is no per-record directory?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

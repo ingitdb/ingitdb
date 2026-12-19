@@ -94,4 +94,4 @@ has a `kind`:
   (the `version:` field pins the set). A shared test-vectors package may follow.
 
 ---
-*This document follows the https://specscore.md/index-specification*
+*This document follows the https://specscore.org/index-specification*

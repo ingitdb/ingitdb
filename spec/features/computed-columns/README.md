@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Approved
 ---
 
@@ -215,4 +215,4 @@ CI (e.g. the Go CLI and a TypeScript client), not by Rehearse scenarios in this 
 - Should computed columns be allowed to declare a `foreign_key` (validated against the derived value), extending `referential-integrity`? Deferred from this MVP.
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

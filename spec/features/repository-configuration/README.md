@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Draft
 ---
 
@@ -84,4 +84,4 @@ A repository with a `.ingitdb/root-collections.yaml` and `.ingitdb/settings.yaml
 - Should there be a per-user `.ingitdb/.local.yaml` ignored by Git for developer-specific overrides, or is configuration purely repo-level?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*
